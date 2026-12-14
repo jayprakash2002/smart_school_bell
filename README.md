@@ -1,11 +1,13 @@
 Project: Smart Classroom Bell
 Sl. No.	Component Name	Pin Name	Arduino UNO Pin	Connection
-1	HC-05 Bluetooth	VCC	5V	Power
-2	HC-05 Bluetooth	GND	GND	Ground
-3	HC-05 Bluetooth	TXD	D10	Data
-4	HC-05 Bluetooth	RXD	D11	Data (Voltage Divider)
-5	Buzzer	Positive (+)	D8	Output
-6	Buzzer	Negative (-)	GND	Ground
+1	HC-05 Bluetooth	|VCC	|5V	Power
+2	HC-05 Bluetooth	|GND	|GND	Ground
+3	HC-05 Bluetooth	|TXD	|D10	Data
+4	HC-05 Bluetooth	|RXD	|D11	Data (Voltage Divider)
+5	Buzzer	Positive |(+)	|D8	Output
+6	Buzzer	Negative |(-)	|GND	Ground
+
+
 Working Principle
 1. Connect the mobile phone to the HC-05 Bluetooth module.
 2. Open a Bluetooth terminal application.
